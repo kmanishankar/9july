@@ -61,8 +61,12 @@
                 <a href="#">Login</a>
             </div>
             <div id="first-child3">
-                <a href="search.html" target="_blank"><input type="text"  placeholder="search here"></a>
-                <img src="search.png" alt="search" width="10px">
+                <form action="search.html" method="GET" target="_blank" style="display: flex; align-items: center;">
+                    <input type="text" name="q" placeholder="search here" aria-label="Search for videos">
+                    <button type="submit" style="border: none; background: none; padding: 0; cursor: pointer; margin-left: 5px;" aria-label="Submit search">
+                        <img src="search.png" alt="" width="10px">
+                    </button>
+                </form>
             </div>
         </div>
         <hr>
