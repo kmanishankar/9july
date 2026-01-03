@@ -32,7 +32,7 @@
           input{
             border-radius: 10px;
             border: 1px solid black;
-            
+
           }
           input:hover{
             border:5px solid black;
@@ -42,7 +42,7 @@
             width:100%;
             height:240px;
             column-gap:40px;
-           
+
             flex-direction: row;
           }
     </style>
@@ -61,8 +61,12 @@
                 <a href="#">Login</a>
             </div>
             <div id="first-child3">
-                <a href="search.html" target="_blank"><input type="text"  placeholder="search here"></a>
-                <img src="search.png" alt="search" width="10px">
+                <form action="search.html" method="GET" target="_blank" style="display: flex; align-items: center;">
+                    <input type="text" name="q" placeholder="search here">
+                    <button type="submit" aria-label="Search" style="border: none; background: none; cursor: pointer; padding: 0 0 0 5px; font-size: 16px;">
+                        &#x1F50D;
+                    </button>
+                </form>
             </div>
         </div>
         <hr>
@@ -92,12 +96,12 @@
          <p>Sundarpichai Motivational Speech</p>
     </div>
     <div>
-        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/U5HvuKEjH6g?si=9tIn9R1f7W8OZRiM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/U5HvuKEjH6g?si=tIn9R1f7W8OZRiM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <p>Jack Ma Motivational Speech</p>
     </div>
        </div>
     </section>
-   
+
 
 </body>
 </html>
