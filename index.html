@@ -32,7 +32,7 @@
           input{
             border-radius: 10px;
             border: 1px solid black;
-            
+
           }
           input:hover{
             border:5px solid black;
@@ -42,9 +42,32 @@
             width:100%;
             height:240px;
             column-gap:40px;
-           
+
             flex-direction: row;
           }
+        .search-form {
+            display: flex;
+            align-items: center;
+        }
+        .search-button {
+            border: none;
+            background: none;
+            padding: 0;
+            cursor: pointer;
+            margin-left: 5px;
+            font-size: 16px;
+        }
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
     </style>
 </head>
 <body>
@@ -61,8 +84,13 @@
                 <a href="#">Login</a>
             </div>
             <div id="first-child3">
-                <a href="search.html" target="_blank"><input type="text"  placeholder="search here"></a>
-                <img src="search.png" alt="search" width="10px">
+                <form action="search.html" method="GET" role="search" class="search-form">
+                    <label for="search-input" class="visually-hidden">Search</label>
+                    <input type="text" id="search-input" name="q" placeholder="search here">
+                    <button type="submit" aria-label="Submit search" class="search-button">
+                        &#128269;
+                    </button>
+                </form>
             </div>
         </div>
         <hr>
@@ -92,12 +120,12 @@
          <p>Sundarpichai Motivational Speech</p>
     </div>
     <div>
-        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/U5HvuKEjH6g?si=9tIn9R1f7W8OZRiM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/U5HvuKEjH6g?si=VprXtwpCkrOql0oE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <p>Jack Ma Motivational Speech</p>
     </div>
        </div>
     </section>
-   
+
 
 </body>
 </html>
