@@ -32,7 +32,7 @@
           input{
             border-radius: 10px;
             border: 1px solid black;
-            
+
           }
           input:hover{
             border:5px solid black;
@@ -42,7 +42,7 @@
             width:100%;
             height:240px;
             column-gap:40px;
-           
+
             flex-direction: row;
           }
     </style>
@@ -61,8 +61,12 @@
                 <a href="#">Login</a>
             </div>
             <div id="first-child3">
-                <a href="search.html" target="_blank"><input type="text"  placeholder="search here"></a>
-                <img src="search.png" alt="search" width="10px">
+                <form action="search.html" method="GET" target="_blank" style="display: flex; align-items: center;">
+                    <input type="text" name="q" placeholder="search here">
+                <button type="submit" aria-label="Search" style="background: none; border: none; cursor: pointer; padding: 0 0 0 5px;">
+                    <img src="search.png" alt="" width="10px">
+                </button>
+                </form>
             </div>
         </div>
         <hr>
@@ -97,7 +101,7 @@
     </div>
        </div>
     </section>
-   
+
 
 </body>
 </html>
