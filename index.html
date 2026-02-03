@@ -27,15 +27,16 @@
           }
           a:hover{
             text-decoration:underline;
-            font-size: 18px;
+
           }
           input{
             border-radius: 10px;
             border: 1px solid black;
+            outline: none;
             
           }
-          input:hover{
-            border:5px solid black;
+          input:hover, input:focus{
+            outline: 2px solid black;
           }
           #second{
             display:flex;
@@ -51,7 +52,7 @@
     <header>
         <div id="first">
             <div id="first-child1">
-                <img src="icon.png" alt="image" width="20px">
+                <img src="icon.png" alt="YouTube Videos logo" width="20px">
             </div>
             <div id="first-child2">
                 <a href="#">Home</a>
@@ -61,8 +62,10 @@
                 <a href="#">Login</a>
             </div>
             <div id="first-child3">
-                <a href="search.html" target="_blank"><input type="text"  placeholder="search here"></a>
-                <img src="search.png" alt="search" width="10px">
+                <form action="search.html" method="GET" target="_blank" style="display: flex; align-items: center; gap: 5px;">
+                    <input type="text" name="q" placeholder="search here" aria-label="Search videos">
+                    <button type="submit" style="background: none; border: none; cursor: pointer; padding: 0; font-size: 16px;" aria-label="Submit Search">🔍</button>
+                </form>
             </div>
         </div>
         <hr>
