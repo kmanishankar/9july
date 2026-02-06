@@ -27,17 +27,17 @@
           }
           a:hover{
             text-decoration:underline;
-            font-size: 18px;
           }
           input{
             border-radius: 10px;
             border: 1px solid black;
-            
+            padding: 2px 5px;
           }
-          input:hover{
-            border:5px solid black;
+          input:hover, input:focus {
+            outline: 2px solid black;
+            outline-offset: 1px;
           }
-          #second{
+          .video-row{
             display:flex;
             width:100%;
             height:240px;
@@ -51,52 +51,52 @@
     <header>
         <div id="first">
             <div id="first-child1">
-                <img src="icon.png" alt="image" width="20px">
+                <img src="icon.png" alt="YouTube videos logo" width="20px">
             </div>
-            <div id="first-child2">
+            <nav id="first-child2" aria-label="Main Navigation">
                 <a href="#">Home</a>
                 <a href="#">Subscribers</a>
                 <a href="#">Channel</a>
                 <a href="#">SignUp</a>
                 <a href="#">Login</a>
-            </div>
-            <div id="first-child3">
-                <a href="search.html" target="_blank"><input type="text"  placeholder="search here"></a>
-                <img src="search.png" alt="search" width="10px">
-            </div>
+            </nav>
+            <form action="search.html" method="GET" id="first-child3" role="search">
+                <input type="text" name="q" placeholder="search here" aria-label="Search">
+                <img src="search.png" alt="" width="10px">
+            </form>
         </div>
         <hr>
     </header>
-    <section>
-       <div id="second">
+    <main>
+       <div class="video-row">
         <div>
-        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/ngMP4CtUQ8k?si=TkKBpuGnly3nTd04" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/ngMP4CtUQ8k?si=TkKBpuGnly3nTd04" title="Sadhguru Motivational Speech" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <p>Sadhguru Motivational Speech</p>
         </div>
        <div>
-        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/vacGRuHDtO0?si=oUNjJjGr8mFdRFnI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/vacGRuHDtO0?si=oUNjJjGr8mFdRFnI" title="Sudha Murthy Motivational Speech" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
          <p>Sudha Murthy Motivational Speech</p>
     </div>
     <div>
-        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/YyCXp_E4sMU?si=VprXtwpCkrOql0oE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/YyCXp_E4sMU?si=VprXtwpCkrOql0oE" title="Gour Gopal Das Motivational Speech" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <p>Gour Gopal Das Motivational Speech</p>
     </div>
        </div>
-        <div id="second">
+        <div class="video-row">
         <div>
-       <iframe width="260px" height="150px" src="https://www.youtube.com/embed/scqU8st_wm0?si=V6z5JNRaOVPOCRWm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       <iframe width="260px" height="150px" src="https://www.youtube.com/embed/scqU8st_wm0?si=V6z5JNRaOVPOCRWm" title="ShashiTharoor Motivational Speech" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <p>ShashiTharoor Motivational Speech</p>
         </div>
        <div>
-       <iframe width="260px" height="150px" src="https://www.youtube.com/embed/LK1Hd_zjypc?si=lAwbEWA0leAQSYcv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       <iframe width="260px" height="150px" src="https://www.youtube.com/embed/LK1Hd_zjypc?si=lAwbEWA0leAQSYcv" title="Sundarpichai Motivational Speech" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
          <p>Sundarpichai Motivational Speech</p>
     </div>
     <div>
-        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/U5HvuKEjH6g?si=9tIn9R1f7W8OZRiM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="260px" height="150px" src="https://www.youtube.com/embed/U5HvuKEjH6g?si=9tIn9R1f7W8OZRiM" title="Jack Ma Motivational Speech" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <p>Jack Ma Motivational Speech</p>
     </div>
        </div>
-    </section>
+    </main>
    
 
 </body>
